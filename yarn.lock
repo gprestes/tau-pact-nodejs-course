@@ -732,15 +732,13 @@
     "@pact-foundation/pact-core-linux-x64-musl" "20.2.0"
     "@pact-foundation/pact-core-windows-x64" "20.2.0"
 
-"@pact-foundation/pact@17.1.4":
-  version "17.1.4"
-  resolved "https://registry.yarnpkg.com/@pact-foundation/pact/-/pact-17.1.4.tgz#810cf70ea5efb24966efb999d4ab15b75d71a0f4"
-  integrity sha512-HrMX+QA/B2Afto6yuQDeMDtTHLv2wtiqdmCIcodlzIlnYrCUg9HT1tFlOtFkjKZ3gsnnc52eeb+9Nm7IZGCW/w==
+"@pact-foundation/pact@17.1.5":
+  version "17.1.5"
+  resolved "https://registry.yarnpkg.com/@pact-foundation/pact/-/pact-17.1.5.tgz#c54e8b61046b3369b74a27ec5554f82b9b1bd1be"
+  integrity sha512-hv5e+ygIX0hmFVdylXkJ3MGhBOgnPgK/qeAGlhyvmaknNWyYW4A74X0ZGop69/cTiZYv2h/gMvbtdve54ptrBg==
   dependencies:
     "@pact-foundation/pact-core" "^20.1.1"
-    "@scarf/scarf" "^1.4.0"
     axios "^1.12.2"
-    body-parser "^2.2.0"
     chalk "4.1.2"
     express "^5.1.0"
     graphql "^16.11.0"
@@ -749,8 +747,7 @@
     https-proxy-agent "^7.0.6"
     js-base64 "^3.7.8"
     lodash "^4.17.21"
-    ramda "^0.32.0"
-    randexp "^0.5.3"
+    randexp "^0.7.0"
     router "^2.2.0"
     stack-utils "^2.0.6"
 
@@ -851,11 +848,6 @@
   version "0.3.6"
   resolved "https://registry.yarnpkg.com/@pkgr/core/-/core-0.3.6.tgz#3569708bd4be4d8870ba32bf1c456dac81600d97"
   integrity sha512-SEeaJLb3qBNF/OaXnaR1NmmBbFYk1zC0ZH/52fATcRPLFg/p791YrcyFFy44Bo9sLaGuSuLp5Q6axbb/O+v/RA==
-
-"@scarf/scarf@^1.4.0":
-  version "1.4.0"
-  resolved "https://registry.yarnpkg.com/@scarf/scarf/-/scarf-1.4.0.tgz#3bbb984085dbd6d982494538b523be1ce6562972"
-  integrity sha512-xxeapPiUXdZAE3che6f3xogoJPeZgig6omHEy1rIY5WVsB3H2BHNnZH+gHG6x91SCWyQCzWGsuL2Hh3ClO5/qQ==
 
 "@sinclair/typebox@^0.34.0":
   version "0.34.52"
@@ -1261,7 +1253,7 @@ baseline-browser-mapping@^2.11.37:
   resolved "https://registry.yarnpkg.com/baseline-browser-mapping/-/baseline-browser-mapping-2.11.41.tgz#a6c7113e6b56fed236cb5bf341fc3469e3529e74"
   integrity sha512-yjL/sZCpbpL0ocwmrUe1YFUelyMcifcByF4UYCBDyubFXQRs3lUjo9VoPKdjoFFhmzLAAGNJb1GBBCQJ6B4eyg==
 
-body-parser@2.4.0, body-parser@^2.2.0, body-parser@^2.3.0:
+body-parser@2.4.0, body-parser@^2.3.0:
   version "2.4.0"
   resolved "https://registry.yarnpkg.com/body-parser/-/body-parser-2.4.0.tgz#337a76249270f83e450ad385a9606ca3b4a75c06"
   integrity sha512-Ifk1KcLrxaGt1occQagQNFNNOqRt1LFuehEnHHzB8Z6cRgIxRU1TBaiIsUiCdA+gy5PL7Y1IX31DNKkRmxtXjQ==
@@ -1520,10 +1512,10 @@ detect-newline@^3.1.0:
   resolved "https://registry.yarnpkg.com/detect-newline/-/detect-newline-3.1.0.tgz#576f5dfc63ae1a192ff192d8ad3af6308991b651"
   integrity sha512-TLz+x/vEXm/Y7P7wn1EJFNLxYpUD4TgMosxY6fAVJUnJMbupHBOncxyWUG9OpTaH9EBD7uFI5LfEgmMOc54DsA==
 
-drange@^1.0.2:
-  version "1.1.1"
-  resolved "https://registry.yarnpkg.com/drange/-/drange-1.1.1.tgz#b2aecec2aab82fcef11dbbd7b9e32b83f8f6c0b8"
-  integrity sha512-pYxfDYpued//QpnLIm4Avk7rsNtAtQkUES2cwAYSvD/wd2pKD71gN2Ebj3e7klzXwjocvE8c5vx/1fxwpqmSxA==
+drange@^2.0.1:
+  version "2.1.2"
+  resolved "https://registry.yarnpkg.com/drange/-/drange-2.1.2.tgz#c7140883f196865c8958f6a977454b6d6dde085a"
+  integrity sha512-Wmc9B+oLozQd9d+4rktgK2Dhvzm08+qcEMYfmAx+eof3U4YYHcAA3B3vlEZRxrempZ1F2Hg1cnrYOYhv6oSZqg==
 
 dunder-proto@^1.0.1:
   version "1.0.1"
@@ -3125,18 +3117,13 @@ quick-format-unescaped@^4.0.3:
   resolved "https://registry.yarnpkg.com/quick-format-unescaped/-/quick-format-unescaped-4.0.4.tgz#93ef6dd8d3453cbc7970dd614fad4c5954d6b5a7"
   integrity sha512-tYC1Q1hgyRuHgloV/YXs2w15unPVh8qfu/qCTfhTYamaw7fyhumKa2yGpdSo87vY32rIclj+4fWYQXUMs9EHvg==
 
-ramda@^0.32.0:
-  version "0.32.0"
-  resolved "https://registry.yarnpkg.com/ramda/-/ramda-0.32.0.tgz#b2116807b59b6b177af7a2ad19b14a3653570e96"
-  integrity sha512-GQWAHhxhxWBWA8oIBr1XahFVjQ9Fic6MK9ikijfd4TZHfE2+urfk+irVlR5VOn48uwMgM+loRRBJd6Yjsbc0zQ==
-
-randexp@^0.5.3:
-  version "0.5.3"
-  resolved "https://registry.yarnpkg.com/randexp/-/randexp-0.5.3.tgz#f31c2de3148b30bdeb84b7c3f59b0ebb9fec3738"
-  integrity sha512-U+5l2KrcMNOUPYvazA3h5ekF80FHTUG+87SEAmHZmolh1M+i/WyTCxVzmi+tidIa1tM4BSe8g2Y/D3loWDjj+w==
+randexp@^0.7.0:
+  version "0.7.0"
+  resolved "https://registry.yarnpkg.com/randexp/-/randexp-0.7.0.tgz#796adb7c4013073acf9ea8f2bbcaad0c4197d402"
+  integrity sha512-jMFphGN7ZferYYGXRfULcL9civvbSoy98V/cAMfdWJ841PyIA8o535NKZGIiTPfIcu8v8hlENLUgYLlgoGBE2Q==
   dependencies:
-    drange "^1.0.2"
-    ret "^0.2.0"
+    drange "^2.0.1"
+    ret "^0.7.0"
 
 range-parser@^1.2.1:
   version "1.3.0"
@@ -3180,10 +3167,10 @@ resolve-from@^5.0.0:
   resolved "https://registry.yarnpkg.com/resolve-from/-/resolve-from-5.0.0.tgz#c35225843df8f776df21c57557bc087e9dfdfc69"
   integrity sha512-qYg9KP24dD5qka9J47d0aVky0N+b4fTU89LN9iDnjB5waksiC49rvMB0PrUJQGoTmH50XPiqOvAjDfaijGxYZw==
 
-ret@^0.2.0:
-  version "0.2.2"
-  resolved "https://registry.yarnpkg.com/ret/-/ret-0.2.2.tgz#b6861782a1f4762dce43402a71eb7a283f44573c"
-  integrity sha512-M0b3YWQs7R3Z917WRQy1HHA7Ba7D8hvZg6UE5mLykJxQVE2ju0IXbGlaHPPlkY+WN7wFP+wUMXmBFA0aV6vYGQ==
+ret@^0.7.0:
+  version "0.7.0"
+  resolved "https://registry.yarnpkg.com/ret/-/ret-0.7.0.tgz#f44aa4c7e62b9983225654604e472b391f44d6be"
+  integrity sha512-obKsEk96AhpwA4y3VXNMjY0bq5UukMECyKfz4u1wWwskiCa5Z1ruSqAXU0VfylTAgwBJ9UUs9ojoBc3kjLGVQg==
 
 router@^2.2.0:
   version "2.3.0"
